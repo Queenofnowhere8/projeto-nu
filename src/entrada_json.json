@@ -1,0 +1,11 @@
+exemplo 1
+[{"operation": "buy","unit_cost": "10.00","quantity": "100"}, {"operation": "sell","unit_cost": "15.00","quantity": "50"}, {"operation": "sell","unit_cost": "15","quantity": "50"}]
+
+exemplo 2
+[{"operation":"buy", "unit_cost":"10.00", "quantity": "10000"}, {"operation":"sell", "unit_cost":"20.00", "quantity": "5000"}, {"operation":"sell", "unit_cost":"5.00", "quantity": "5000"}]
+
+exemplo 1+2
+[{"operation": "buy","unit_cost": "10.00","quantity": "100"}, {"operation": "sell","unit_cost": "15.00","quantity": "50"}, {"operation": "sell","unit_cost": "15","quantity": "50"},{"operation":"buy", "unit_cost":"10.00", "quantity": "10000"}, {"operation":"sell", "unit_cost":"20.00", "quantity": "5000"}, {"operation":"sell", "unit_cost":"5.00", "quantity": "5000"}]
+
+exemplo 3
+[{"operation":"buy", "unit_cost":"10.00", "quantity": "10000"}, {"operation":"sell", "unit_cost":"5.00", "quantity": "5000"}, {"operation":"sell", "unit_cost":"20.00", "quantity": "3000"}]
