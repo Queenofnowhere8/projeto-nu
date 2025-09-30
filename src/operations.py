@@ -1,9 +1,7 @@
 from decimal import Decimal, ROUND_HALF_UP
 
 def to_decimal(value):
-    #quantize arrendonda para ter 2 casas decimais
-    #roud_half_up para arrendondar para cima
-    return Decimal(str(value)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
+    return Decimal(value).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP)
 
 class Operation:
     def __init__(self, operation, unit_cost, quantity):
@@ -33,7 +31,7 @@ class Portfolio:
 
     def _sell(self, op: Operation):
         if op.quantity > self.quantidade_total:
-            raise ValueError("você está tentando vender mais ações do que possui")
+            raise ValueError("Você está tentando vender mais ações do que possui")
 
         self.quantidade_total -= op.quantity
 
@@ -45,7 +43,6 @@ class Portfolio:
 
         if valor_total <= Decimal("20000.00"):
             if lucro < 0:
-                #abs serve para ignorar o sinal pois quando pega diferença ele pode retornar negativo
                 self.perda += abs(lucro)
             elif self.perda >= lucro:
                 self.perda -= lucro
